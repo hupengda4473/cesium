@@ -3,7 +3,7 @@
 * */
 
 import * as Cesium from "cesium"
-import image from '../../public/image1.png'
+import image from '../assets/image1.png'
 
 //添加红线 entities
 const addRedLine = async (viewer) => {

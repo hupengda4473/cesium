@@ -44,7 +44,7 @@ import * as Primitive from './Primitive'
 import * as loadTopoJson from './loadTopoJson'
 import * as loadGeojson from './loadGeojson'
 import {initClickEvent} from './clickEvent'
-import image from '../../public/banmian.jpg'
+import image from '../assets/banmian.jpg'
 import appPinia from "../stores/counter"
 
 const appStore = appPinia()

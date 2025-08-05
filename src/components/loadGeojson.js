@@ -1,5 +1,5 @@
 import * as Cesium from "cesium"
-import image from "../../public/banmian.jpg"
+import image from '../assets/banmian.jpg'
 
 // 添加测试数据面图层Geojson
 const loadGeojson = async (viewer, manager) => {
